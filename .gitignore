@@ -1,0 +1,38 @@
+# Data files (too large)
+data/raw/*.parquet
+data/raw/*.csv
+data/processed/*.parquet
+data/embeddings/*.npy
+
+# Model files (too large)
+models/faiss_index.bin
+models/esci_classifier/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temp files
+.tmp/
+temp/
